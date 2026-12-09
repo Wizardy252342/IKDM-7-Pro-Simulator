@@ -2,7 +2,7 @@
 
 [![License: MIT](https://shields.io)](https://opensource.org)
 [![Python 3.10+](https://shields.io)](https://python.org)
-[![Data Source: NASA Exoplanet Archive](https://exoplanetarchive.ipac.caltech.edu/index.html)
+[![Data Source: NASA Exoplanet Archive](https://shields.io)](https://exoplanetarchive.ipac.caltech.edu/index.html)
 
 **IKDM-7 Pro** (*Иерархическая каскадно-динамическая модель абиогенеза и эволюции биосигнатур*) is an end-to-end 7-level astrobiological simulation framework coupling galactic metallicity, stellar flare activity, planetary interior geophysics, meteoritic remanent magnetism, and spatio-temporal prebiotic reaction-diffusion kinetics with exoplanet observability.
 
